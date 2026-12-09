@@ -1,0 +1,15 @@
+NORTHLINE SUPPLIES
+INVOICE #NL-2026-0841
+----------------------------------------
+Date: 4 Dec 2026
+Bill To: Simpo Operations Team
+Address: 420 Harbor Way, Suite 300
+
+Line Items:
+  1. Industrial Thermal Labels (x20)     $4,200.00
+  2. Barcode Scanner Docking Kits (x15)  $6,500.00
+  3. Express Freight & Handling          $1,600.00
+
+Subtotal:                               $12,300.00
+Total Due:                              $12,300.00  [SCAN NOTE: Ink smudge on '3' -> verify $12,300 vs $12,800]
+Payment Terms: Net 30
